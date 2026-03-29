@@ -1,0 +1,66 @@
+:root {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+* {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.grid-layout {
+    max-width: 100%;
+    overflow: auto;
+    padding: 10px;
+}
+
+.grid-container {
+    border: 2px solid #ffffff00;
+    /* border: 2px solid rgb(40, 103, 48); */
+}
+
+.grid-row-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.grid-item {
+    flex: 0 0 20px;
+    border: 2px solid #286730;
+    width: 20px;
+    height: 20px;
+}
+
+/* .grid-item:hover {
+    background-color: black;
+} */
+
+.define-grid {
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 16px;
+    width: 140px;
+    height: 36px;
+    margin: 12px;
+    background-color: #5ec56c;
+    border: none;
+    border-radius: 8px;
+    color: #000000;
+    box-shadow: 1px 1px 4px #35353580;
+
+}
+
+.define-grid:hover {
+    background-color: #3a7742;
+    color: #f7f6f6;
+}
+
+.define-grid:active {
+    transform: scale(0.98);
+}
